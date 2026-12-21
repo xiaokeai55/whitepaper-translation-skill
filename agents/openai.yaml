@@ -1,0 +1,4 @@
+interface:
+  display_name: "白皮书Word翻译"
+  short_description: "逐句翻译金融与网络安全指南，复用法规原文和已审核应答并检查链接及版式"
+  default_prompt: "请用 $whitepaper-translation-skill 将我指定的腾讯云中文 Word 白皮书翻译成目标语言并完成全文校对。"
